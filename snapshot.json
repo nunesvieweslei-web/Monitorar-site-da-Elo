@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-24T22:11:11",
+  "timestamp": "2026-11-26T21:14:34",
   "linhas": [
     "Ofertas | Elo",
     "Promoção",
@@ -26,6 +26,10 @@
     "Conectividade",
     "Soluções digitais",
     "Educação",
+    "Crédito",
+    "Umbro",
+    "Ganhe 15% de desconto na primeira compra no site da Umbro. Resgate o cupom e aproveite!",
+    "Explorar benefício",
     "Crédito e Débito",
     "Ultragaz",
     "Ganhe 20% de desconto na compra do seu botijão de gás pelo app da Ultragaz.",
@@ -865,6 +869,7 @@
     "/ofertas/ultragaz-15/",
     "/ofertas/ultragaz-20/",
     "/ofertas/ultragaz/",
+    "/ofertas/umbro/",
     "/ofertas/veloe-livelo/",
     "/ofertas/verisure/",
     "/ofertas/vivara/",
